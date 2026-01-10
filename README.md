@@ -1,2 +1,51 @@
-# pinn_pendulum
+# Physics Informed Neural Networks (PINN)
 Educational repo for learning about physics informed neural networks (PINNs) and their applications
+
+## Problem overview
+Physics informed neural networks (PINNs) are a kind of neural network that incorporates physical laws
+into the loss function so that the learning process is consistent with the underlying physics
+and the model can generalise effectively on unseen data. Additionally, these models can be more effective
+with limited or noisy training data.
+
+In the case of a damped, linear pendulum, with the aproximation that for a small amplitude we have 
+$\sin \theta \approx \theta$, the governing equation is the following linear, second-order ordinary
+differential equation seen below:
+
+$$
+\ddot{\theta} + \lambda \dot{\theta} + \omega^2 \theta = 0
+$$
+
+Where $\theta$ is the angle, $\lambda$ is the damping coefficient, and $\omega$ is the angular frequency.
+
+For convenience, $\beta = \lamba/2$. The analytical solution for the underdamped pendulum ($\beta < \omega$) is
+given by:
+
+$$
+\theta(t) = e^{-\beta t} (A \cos \omega_* t + B \sin \omega_* t)
+$$
+
+
+Where $\omega_* = \sqrt(\omega^2 - \beta^2)$
+---
+
+## (Optional/Recommended) Setup python virtual environment
+```
+python3 -m venv env
+```
+
+### Activate environment
+Linux/mac:
+```
+source env/bin/activate
+```
+Windows:
+```
+env\Scripts\activate
+```
+---
+## Install the required packages
+```
+pip install -r requirements.txt
+```
+
+---

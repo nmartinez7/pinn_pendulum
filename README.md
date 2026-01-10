@@ -29,14 +29,20 @@ Where $\omega_* = \sqrt{\omega^2 - \beta^2}$ .
 
 <br>
 
-The exercise walk-through is done in the pinn_pendulum.ipynb jupyter notebook, and the functions used in the notebook can be found in \utils.
+The exercise walk-through is done in the **`pinn_pendulum.ipynb`** jupyter notebook, and the functions used in the notebook can be found in **\utils**.
 
 ### Intro/visualization
 
 Assuming an initial angle $\theta_0 = 10.0^\circ$.
 
 <p align="center">
-  <img src="temp_plots/underdamped_pendulum.png" width="400" alt="Centered Logo">
+  <img src="temp_plots/underdamped_pendulum.png" width="600" alt="Centered Logo">
+</p>
+
+Let's say we only have training data for the first 2 seconds:
+
+<p align="center">
+  <img src="temp_plots/training_data.png" width="600" alt="Centered Logo">
 </p>
 
 

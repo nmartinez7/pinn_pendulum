@@ -39,7 +39,7 @@ Assuming an initial angle $\theta_0 = 10.0^\circ$.
   <img src="temp_plots/underdamped_pendulum.png" width="600" alt="Centered Logo">
 </p>
 
-## Naive/conventional neural network
+### Naive/conventional neural network
 Let's say we only have training data for the first 2 seconds:
 
 <p align="center">
@@ -53,6 +53,22 @@ in the following way:
   <img src="nn.gif" width="600" alt="Centered logo">
 </p>
 
+Incapable of properly generalising on unseen data.
+
+## PINN
+The PINN's loss function incorporates the physics, accelerating/enabling the network to find the solution to the
+differential equation, figure below courtesy of [Mathworks](https://uk.mathworks.com/discovery/physics-informed-neural-networks.html):
+
+<p align="center">
+  <img src="temp_plots/pinn_loss_function_mathworks.png" width="600" alt="Centered Logo">
+</p>
+
+
+The PINN, with the same architecture/number of parameters of the conventional neural network, would behave in the following way:
+
+<p align="center">
+  <img src=pinn.gif" width="600" alt="Centered logo">
+</p>
 
 ---
 

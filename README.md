@@ -68,7 +68,7 @@ differential equation, figure below courtesy of [Mathworks](https://uk.mathworks
 The PINN, with the same architecture/number of parameters of the conventional neural network, would behave in the following way:
 
 <p align="center">
-  <img src=pinn.gif" width="600" alt="Centered logo">
+  <img src="pinn.gif" width="600" alt="Centered logo">
 </p>
 
 ---

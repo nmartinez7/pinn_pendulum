@@ -33,7 +33,11 @@ The exercise walk-through is done in the pinn_pendulum.ipynb jupyter notebook, a
 
 ### Intro/visualization
 
-Assuming an initial angle $theta_0 = 10.0^\circ$.
+Assuming an initial angle $\theta_0 = 10.0^\circ$.
+
+<p align="center">
+  <img src="temp_plots/underdamped_pendulum.png" width="400" alt="Centered Logo">
+</p>
 
 
 ---

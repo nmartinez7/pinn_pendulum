@@ -59,6 +59,8 @@ Incapable of properly generalising on unseen data.
 The PINN's loss function incorporates the physics, accelerating/enabling the network to find the solution to the
 differential equation, figure below courtesy of [Mathworks](https://uk.mathworks.com/discovery/physics-informed-neural-networks.html):
 
+<br>
+
 <p align="center">
   <img src="temp_plots/pinn_loss_function_mathworks.png" width="600" alt="Centered Logo">
 </p>

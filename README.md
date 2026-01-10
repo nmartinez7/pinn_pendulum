@@ -39,10 +39,18 @@ Assuming an initial angle $\theta_0 = 10.0^\circ$.
   <img src="temp_plots/underdamped_pendulum.png" width="600" alt="Centered Logo">
 </p>
 
+## Naive/conventional neural network
 Let's say we only have training data for the first 2 seconds:
 
 <p align="center">
   <img src="temp_plots/training_data.png" width="600" alt="Centered Logo">
+</p>
+
+A conventional, feed-forward, 3-layer neural network with 32 hidden-units in each layer, would behave
+in the following way:
+
+<p align="center">
+  <img src="nn.gif" width="600" alt="Centered logo">
 </p>
 
 

@@ -17,7 +17,7 @@ $$
 
 Where $\theta$ is the angle, $\lambda$ is the damping coefficient, and $\omega$ is the angular frequency.
 
-For convenience, $\beta = \lamba/2$. The analytical solution for the underdamped pendulum ($\beta < \omega$) is
+For convenience, $\beta = \frac{\lambda}{2}$. The analytical solution for the underdamped pendulum ($\beta < \omega$) is
 given by:
 
 $$
@@ -25,7 +25,8 @@ $$
 $$
 
 
-Where $\omega_* = \sqrt(\omega^2 - \beta^2)$
+Where $\omega_* = \sqrt{\omega^2 - \beta^2}$.
+
 ---
 
 ## (Optional/Recommended) Setup python virtual environment

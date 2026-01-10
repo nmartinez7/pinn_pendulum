@@ -62,7 +62,7 @@ differential equation, figure below courtesy of [Mathworks](https://uk.mathworks
 <br>
 
 <p align="center">
-  <img src="temp_plots/pinn_loss_function_mathworks.png" width="600" alt="Centered Logo">
+  <img src="temp_plots/pinn_loss_function_mathworks.PNG" width="600" alt="Centered Logo">
 </p>
 
 The PINN, with the same architecture/number of parameters of the conventional neural network, would behave in the following way:

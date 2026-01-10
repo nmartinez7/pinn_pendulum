@@ -25,7 +25,16 @@ $$
 $$
 
 
-Where $\omega_* = \sqrt{\omega^2 - \beta^2}$.
+Where $\omega_* = \sqrt{\omega^2 - \beta^2}$ .
+
+<br>
+
+The exercise walk-through is done in the pinn_pendulum.ipynb jupyter notebook, and the functions used in the notebook can be found in \utils.
+
+### Intro/visualization
+
+Assuming an initial angle $theta_0 = 10.0^\circ$.
+
 
 ---
 
